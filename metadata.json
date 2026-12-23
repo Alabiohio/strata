@@ -1,0 +1,6 @@
+{
+  "name": "STRATA — 3D Technology Showroom",
+  "description": "An immersive 3D digital technology showroom and e-commerce experience for flagship laptops, smartphones, wireless audio, wearables, and precision accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
